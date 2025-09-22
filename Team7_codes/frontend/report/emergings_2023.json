@@ -1,0 +1,60 @@
+{
+    "ai simulation": [
+        "DriveGAN: Towards a Controllable High-Quality Neural Simulation",
+        "02f316857c1d20649b18e5fec3e92dda8ef1d0a0",
+        69,
+        [
+            "Seung Wook Kim",
+            "Jonah Philion",
+            "Antonio Torralba",
+            "Sanja Fidler"
+        ],
+        "CVPR",
+        2021,
+        "Realistic simulators are critical for training and verifying robotics systems. While most of the contemporary simulators are hand-crafted, a scaleable way to build simulators is to use machine learning to learn how the environment behaves in response to an action, directly from data. In this work, we aim to learn to simulate a dynamic environment directly in pixel-space, by watching unannotated sequences of frames and their associated actions. We introduce a novel high-quality neural simulator referred to as DriveGAN that achieves controllability by disentangling different components without supervision. In addition to steering controls, it also includes controls for sampling features of a scene, such as the weather as well as the location of non-player objects. Since DriveGAN is a fully differentiable simulator, it further allows for re-simulation of a given video sequence, offering an agent to drive through a recorded scene again, possibly taking different actions. We train DriveGAN on multiple datasets, including 160 hours of real-world driving data. We showcase that our approach greatly surpasses the performance of previous data-driven simulators, and al-lows for new key features not explored before."
+    ],
+    "prompt engineering": [
+        "Conditional Prompt Learning for Vision-Language Models",
+        "b879450f50a6113f44a5baf0bcd5b4331eeb7bbc",
+        666,
+        [
+            "Kaiyang Zhou",
+            "Jingkang Yang",
+            "Chen Change Loy",
+            "Ziwei Liu"
+        ],
+        "CVPR",
+        2022,
+        "With the rise of powerful pre-trained vision-language models like CLIP, it becomes essential to investigate ways to adapt these models to downstream datasets. A recently proposed method named Context Optimization (CoOp) introduces the concept of prompt learning\u2014a recent trend in NLP\u2014to the vision domain for adapting pre-trained vision-language models. Specifically, CoOp turns context words in a prompt into a set of learnable vectors and, with only a few labeled images for learning, can achieve huge improvements over intensively-tuned manual prompts. In our study we identify a critical problem of CoOp: the learned context is not generalizable to wider unseen classes within the same dataset, suggesting that CoOp overfits base classes observed during training. To address the problem, we propose Conditional Context Optimization (CoCoOp), which extends CoOp by further learning a lightweight neural network to generate for each image an input-conditional token (vector). Compared to CoOp's static prompts, our dynamic prompts adapt to each instance and are thus less sensitive to class shift. Extensive experiments show that CoCoOp generalizes much better than CoOp to unseen classes, even showing promising transferability beyond a single dataset; and yields stronger domain generalization performance as well. Code is available at https://github.com/KaiyangZhou/CoOp."
+    ],
+    "neuro-symbolic ai": [
+        "Right for the Right Concept: Revising Neuro-Symbolic Concepts by Interacting with their Explanations",
+        "329f9972e42ad78854282d50161c8f208c8e4983",
+        84,
+        [
+            "Wolfgang Stammer",
+            "Patrick Schramowski",
+            "Kristian Kersting"
+        ],
+        "CVPR",
+        2020,
+        "Most explanation methods in deep learning map importance estimates for a model\u2019s prediction back to the original input space. These \"visual\" explanations are often insufficient, as the model\u2019s actual concept remains elusive. Moreover, without insights into the model\u2019s semantic concept, it is difficult \u2014if not impossible\u2014 to intervene on the model\u2019s behavior via its explanations, called Explanatory Interactive Learning. Consequently, we propose to intervene on a Neuro-Symbolic scene representation, which allows one to revise the model on the semantic level, e.g. \"never focus on the color to make your decision\". We compiled a novel confounded visual scene data set, the CLEVR-Hans data set, capturing complex compositions of different objects. The results of our experiments on CLEVR-Hans demonstrate that our semantic explanations, i.e. compositional explanations at a per-object level, can identify confounders that are not identifiable using \"visual\" explanations only. More importantly, feedback on this semantic level makes it possible to revise the model from focusing on these factors."
+    ],
+    "multi-agent": [
+        "Trust Region Policy Optimisation in Multi-Agent Reinforcement Learning",
+        "27302766f8d0eb6c052eb400e234c5be0e7a767e",
+        117,
+        [
+            "Jakub Grudzien Kuba",
+            "Ruiqing Chen",
+            "Muning Wen",
+            "Ying Wen",
+            "Fanglei Sun",
+            "Jun Wang",
+            "Yaodong Yang"
+        ],
+        "ICLR",
+        2021,
+        "Trust region methods rigorously enabled reinforcement learning (RL) agents to learn monotonically improving policies, leading to superior performance on a variety of tasks. Unfortunately, when it comes to multi-agent reinforcement learning (MARL), the property of monotonic improvement may not simply apply; this is because agents, even in cooperative games, could have conflicting directions of policy updates. As a result, achieving a guaranteed improvement on the joint policy where each agent acts individually remains an open challenge. In this paper, we extend the theory of trust region learning to MARL. Central to our findings are the multi-agent advantage decomposition lemma and the sequential policy update scheme. Based on these, we develop Heterogeneous-Agent Trust Region Policy Optimisation (HATPRO) and Heterogeneous-Agent Proximal Policy Optimisation (HAPPO) algorithms. Unlike many existing MARL algorithms, HATRPO/HAPPO do not need agents to share parameters, nor do they need any restrictive assumptions on decomposibility of the joint value function. Most importantly, we justify in theory the monotonic improvement property of HATRPO/HAPPO. We evaluate the proposed methods on a series of Multi-Agent MuJoCo and StarCraftII tasks. Results show that HATRPO and HAPPO significantly outperform strong baselines such as IPPO, MAPPO and MADDPG on all tested tasks, therefore establishing a new state of the art."
+    ]
+}
